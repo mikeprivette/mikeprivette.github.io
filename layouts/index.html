@@ -29,6 +29,18 @@
         </section>
 
         <section class="section">
+            <h2 class="section-label">Other work</h2>
+            <div class="work-item">
+                <div class="work-title"><a href="https://github.com/mikeprivette/ai-security-shared-responsibility" target="_blank" rel="noopener">AI Security Shared Responsibility Model</a></div>
+                <div class="work-desc">An open-source framework for teams deciding who owns each security responsibility in an AI system.</div>
+                <div class="work-meta">
+                    <span class="tag">open source</span>
+                    <span class="tag">framework</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
             <h2 class="section-label">Writing</h2>
             {{ with first 3 (where .Site.RegularPages "Section" "writing") }}
             <ul class="post-list">
@@ -43,18 +55,6 @@
             {{ end }}
             <div class="links">
                 <a href="{{ relref . "/writing" }}">All writing</a>
-            </div>
-        </section>
-
-        <section class="section">
-            <h2 class="section-label">Other work</h2>
-            <div class="work-item">
-                <div class="work-title"><a href="https://github.com/mikeprivette/ai-security-shared-responsibility" target="_blank" rel="noopener">AI Security Shared Responsibility Model</a></div>
-                <div class="work-desc">An open-source framework for teams deciding who owns each security responsibility in an AI system.</div>
-                <div class="work-meta">
-                    <span class="tag">open source</span>
-                    <span class="tag">framework</span>
-                </div>
             </div>
         </section>
 
