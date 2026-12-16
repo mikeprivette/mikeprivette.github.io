@@ -16,17 +16,35 @@ Mike Privette’s personal site and writing on cybersecurity markets. Hugo rende
 
 ## Edit the homepage
 
-Edit the copy and links for About, Work, Now, Previously, Subscribe, and Elsewhere in [layouts/index.html](layouts/index.html). The Writing section in that template pulls in up to three posts automatically.
+Edit the copy and links for About, Work, Now, Previously, Subscribe, and Elsewhere in [layouts/index.html](layouts/index.html). The Writing section lists up to three posts and always shows the **All writing** link to `/writing/`, even when there are no published posts.
 
-## Write an article
+## Breadcrumb navigation
 
-Edit an existing Markdown file in [content/writing/](content/writing/), or run this command from the repository root to create one.
+The terminal-style breadcrumb above the page heading marks the current page with `aria-current="page"`.
 
-```sh
-hugo new writing/my-post.md
-```
+| Page | Breadcrumb | Link behavior |
+| --- | --- | --- |
+| Homepage | `~/ mike.privette` | The prompt links to the homepage at `/`. |
+| Writing index | `~/ mike.privette/writing` | `mike.privette` links home, and `writing` links to the current index at `/writing/`. |
+| Individual post | `~/ mike.privette/writing/Hello World` | `mike.privette` links home, and `writing` returns to the index. The final segment displays the post’s title as plain text. |
 
-Open `content/writing/my-post.md`. Set the title, date, and description in the front matter, then write the article below the closing `---`. New posts default to `draft: false`. Set `draft: true` while working and switch it back to `false` when ready to publish.
+## Write and publish a post
+
+1. **Choose a file.** From the repository root, run `git switch master`. To finish the existing draft, open [content/writing/hello-world.md](content/writing/hello-world.md). For a new post, run `hugo new writing/my-post.md`, replacing `my-post` with the name you want in the URL.
+
+2. **Write and preview.** Set the title, date, and description between the file’s opening and closing `---` lines. Write the article below them. Keep `draft: true` while editing (the new-post template defaults to `false`). Run `hugo server -D` and open the post from the [local writing index](http://localhost:1313/writing/).
+
+3. **Publish.** When the article is ready, save it with `draft: false` and a date that has already arrived. Commit the Markdown file and push it to `master`. For the existing Hello World draft, the commands are:
+
+   ```sh
+   git add -- content/writing/hello-world.md
+   git commit -m "Publish Hello World"
+   git push origin master
+   ```
+
+   For a different article, substitute its filename and title. If you work on a branch, merging the commit into `master` also triggers deployment.
+
+4. **Check the live post.** Once **Deploy Hugo site to Pages** succeeds in GitHub Actions, open the [live writing index](https://mikeprivette.com/writing/) and follow the article link. For `hello-world.md`, the default post URL is `https://mikeprivette.com/writing/hello-world/`.
 
 To change how posts appear, edit the [writing index template](layouts/writing/list.html) for `/writing/` or the [article template](layouts/writing/single.html) for individual posts.
 
