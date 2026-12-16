@@ -48,9 +48,8 @@ hugo new writing/my-post-title.md
 
 ## Editing Content
 
-- **Homepage sections** (About, Work, Now, Previously, Elsewhere): edit `layouts/index.html`
+- **Homepage sections** (Return on Security, Writing, Other work, About, Elsewhere): edit `layouts/index.html`
 - **Blog posts**: add `.md` files to `content/writing/`. Front matter: `title`, `date`, `description`, `draft`
-- **"Now" section**: update when priorities shift
 
 ## Theme System
 

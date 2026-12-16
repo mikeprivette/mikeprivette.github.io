@@ -16,7 +16,7 @@ Mike Privette’s personal site and writing on cybersecurity markets. Hugo rende
 
 ## Edit the homepage
 
-Edit the copy and links for About, Work, Now, Previously, Subscribe, and Elsewhere in [layouts/index.html](layouts/index.html). The Writing section lists up to three posts and always shows the **All writing** link to `/writing/`, even when there are no published posts.
+Edit the homepage copy and links for Return on Security, The Signal, and the weekly briefing in [layouts/index.html](layouts/index.html). The Writing section lists up to three posts and always shows the **All writing** link to `/writing/`, even when there are no published posts.
 
 ## Breadcrumb navigation
 
