@@ -32,7 +32,7 @@ The terminal-style breadcrumb above the page heading marks the current page with
 
 1. **Choose a file.** From the repository root, run `git switch master`. To finish the existing draft, open [content/writing/hello-world.md](content/writing/hello-world.md). For a new post, run `hugo new writing/my-post.md`, replacing `my-post` with the name you want in the URL.
 
-2. **Write and preview.** Set the title, date, and description between the file’s opening and closing `---` lines. Write the article below them. Keep `draft: true` while editing (the new-post template defaults to `false`). Run `hugo server -D` and open the post from the [local writing index](http://localhost:1313/writing/).
+2. **Write and preview.** Set the title, date, and description between the file’s opening and closing `---` lines. Write the article below them. New posts start with `draft: true`. You can commit and push unfinished posts to `master` with this setting. Hugo excludes drafts from the published site. Run `hugo server -D` and open the post from the [local writing index](http://localhost:1313/writing/).
 
 3. **Publish.** When the article is ready, save it with `draft: false` and a date that has already arrived. Commit the Markdown file and push it to `master`. For the existing Hello World draft, the commands are:
 
