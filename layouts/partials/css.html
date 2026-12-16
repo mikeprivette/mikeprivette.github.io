@@ -107,7 +107,10 @@
         animation: fadeIn 0.4s ease forwards;
     }
 
-    .prompt::before { content: '~/ '; color: var(--text-dim); }
+    div.prompt::before { content: '~/ '; color: var(--text-dim); }
+    .prompt [aria-hidden="true"] { color: var(--text-dim); }
+    .prompt a { color: inherit; text-underline-offset: 0.2em; }
+    .prompt a:hover, .prompt a:focus-visible { color: var(--text-bright); }
 
     .name {
         font-size: 2.2rem;

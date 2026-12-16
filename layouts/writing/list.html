@@ -1,6 +1,8 @@
 {{ define "main" }}
         <header class="header">
-            <div class="prompt">mike.privette/writing</div>
+            <nav class="prompt" aria-label="Breadcrumb">
+                <a href="{{ .Site.Home.RelPermalink }}" aria-label="mike.privette home"><span aria-hidden="true">~/ </span>mike.privette</a><span aria-hidden="true">/</span><a href="{{ .RelPermalink }}" aria-current="page">writing</a>
+            </nav>
             <h1 class="name">Writing<span class="cursor-blink" aria-hidden="true"></span></h1>
             <div class="tagline">Thinking out loud about <span class="highlight">cybersecurity markets, intelligence, and economics</span></div>
         </header>
