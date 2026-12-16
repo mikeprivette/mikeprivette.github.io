@@ -1,5 +1,9 @@
 {{ define "main" }}
-        <a href="/writing/" class="back-link">Back to writing</a>
+        <nav class="prompt" aria-label="Breadcrumb">
+            <a href="{{ .Site.Home.RelPermalink }}" aria-label="mike.privette home"><span aria-hidden="true">~/ </span>mike.privette</a>
+            <span aria-hidden="true">/</span><a href="{{ .FirstSection.RelPermalink }}">writing</a>
+            <span aria-hidden="true">/</span><span aria-current="page">{{ .LinkTitle }}</span>
+        </nav>
 
         <article>
             <header class="article-header">
