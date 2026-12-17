@@ -21,9 +21,32 @@ Claude pulled all 105 ratings into a spreadsheet. I’d given a Navarra Garnacha
 
 {{< figure src="vivino-ratings.jpg" link="vivino-ratings.jpg" alt="Claude’s summary of my Vivino scores, including a Navarra Garnacha at 4.6 and Pinot Noirs at 2.8 and 3.7." caption="My ratings, grouped by Claude in the original chat." >}}
 
+<details class="screenshot-text">
+<summary>Read the Vivino ratings as text</summary>
+
+- **Highest reds.** Bobal and Navarra Garnacha both scored 4.6 out of 5. A Barossa Grenache scored 4.5, a Rioja Garnacha 4.4, and two other Garnachas 4.3.
+- **Other reds I liked.** Southern Rhône blends scored 4.5 and 4.3. Touriga wines from Douro and Dão ranged from 4.1 to 4.3.
+- **Whites.** My Mâcon Chardonnay scores were 4.5, 4.5 and 4.2. Sauvignon wines from Sancerre and Marlborough scored 4.5, 4.4 and 4.2.
+- **Sparkling.** A frizzante from Brescia scored 4.5.
+- **Lower scores.** Pinot Noir scored 2.8 and 3.7, Beaujolais 3.7, and Nebbiolo and Barolo ranged from 3.0 to 3.4. That helped Claude pick Garnacha for the turkey.
+
+</details>
+
 On Ocado, Claude found the same Louis Jadot Mâcon-Villages I’d rated 4.5, on offer at £14.50. For the red, it found a bottle I could try for £14. The Tandem Inmune was a Garnacha from Navarra, the same grape and region as my 4.6. I liked being able to see which bottle I’d actually tried and why Claude thought I’d like the other one.
 
 {{< figure src="ocado-shortlist.jpg" link="ocado-shortlist.jpg" alt="Claude’s shortlist pairs each Ocado price with the Vivino rating or preference behind the pick." caption="The shortlist Claude showed me before adding anything to the trolley. Prices are from the day I shopped." >}}
+
+<details class="screenshot-text">
+<summary>Read the six Ocado picks as text</summary>
+
+- **Louis Jadot Mâcon-Villages · £14.50** (was £16.50). The main white was the same wine I’d rated 4.5.
+- **Henri Bourgeois Les Baronnes Sancerre · £24.50** (was £28.50). A pricier white from the producer of a Sancerre I’d rated 4.5.
+- **Tandem Inmune Garnacha Navarra · £14** (was £16). The main red shared a grape and region with one of my 4.6s.
+- **La Miranda Secastilla Garnacha Somontano · £16.** A higher-altitude alternative with a fresher style. Its 5.0 on Ocado came from just four reviews.
+- **Paxton Thomas Block Grenache · £19.75** (was £24.75). The closest match Claude found to the Bugalugs Grenache I’d rated 4.5.
+- **Guigal Côtes du Rhône · £12.50** (was £14.50). The value pick among the reds fit my scores for Rhône blends.
+
+</details>
 
 Claude suggested four more whites for the first part of dinner and six reds for the main course and second helpings. Ten bottles at my target price gave me a working budget of £150 for the additional wine. That let me put one £19.75 Grenache in the mix alongside a £12.50 Rhône and still come in under budget. Claude added the ten bottles to my Ocado trolley for £144.75. When I asked whether we’d got a case discount, it checked. The savings came from offers on individual bottles. I could leave the count at ten.
 
