@@ -1,7 +1,7 @@
 ---
 title: "Shopping for Thanksgiving wine with Claude"
 date: 2026-12-16T09:17:09Z
-draft: true
+draft: false
 description: "I have an app full of wines I like and somehow still go blank when it’s my turn to pick a bottle. My wife had an idea about that."
 ---
 
