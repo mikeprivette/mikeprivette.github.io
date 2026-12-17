@@ -2,7 +2,7 @@
 title: "Shopping for Thanksgiving wine with Claude"
 date: 2026-12-16T09:17:09Z
 draft: true
-description: "How Claude used my 105 Vivino ratings to pick ten bottles for Thanksgiving and add them to my Ocado trolley for £137.50."
+description: "I have an app full of wines I like and somehow still go blank when it’s my turn to pick a bottle. My wife had an idea about that."
 ---
 
 Every so often I find a use for AI in everyday life and I swear I can hear a little video game chime. *New life skill acquired.* This Thanksgiving it was picking wine for a table of twelve. Shoutout to my wife who gave me the idea to use AI to do this.
