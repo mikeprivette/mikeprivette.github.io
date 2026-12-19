@@ -46,7 +46,7 @@ The terminal-style breadcrumb above the page heading marks the current page with
 
 4. **Check the live post.** Once **Deploy Hugo site to Pages** succeeds in GitHub Actions, open the [live writing index](https://mikeprivette.com/writing/) and follow the article link. For `hello-world.md`, the default post URL is `https://mikeprivette.com/writing/hello-world/`.
 
-For a post with screenshots, keep the images alongside the post in a page bundle (for example, `content/writing/my-post/index.md` and `content/writing/my-post/ratings.jpg`). The [Thanksgiving draft](content/writing/thanksgiving-wine/index.md) shows how to link to the original image and include expandable, readable text below it. Follow the [desktop and mobile preview checks](AGENTS.md) before publishing.
+For a post with screenshots, keep the images alongside the post in a page bundle (for example, `content/writing/my-post/index.md` and `content/writing/my-post/ratings.jpg`). The [Thanksgiving post](content/writing/thanksgiving-wine/index.md) links each screenshot to the original and works the relevant scores and prices into the story. Follow the [desktop and mobile preview checks](AGENTS.md) before publishing.
 
 To change how posts appear, edit the [writing index template](layouts/writing/list.html) for `/writing/` or the [article template](layouts/writing/single.html) for individual posts.
 
